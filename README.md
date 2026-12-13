@@ -2,12 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,31&height=220&section=header&text=Agam%20Pandey&fontSize=52&fontAlignY=38&desc=Software%20Development%20Engineer%20%7C%20Agentic%20AI%20%26%20Full-Stack%20Systems&descAlignY=62&descSize=19&fontColor=ffffff" width="100%" alt="Header Banner"/>
 
   <p align="center">
-    <a href="https://agampandey03.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-    <a href="https://linkedin.com/in/agam-pandey03"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://agampandey03.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+    <a href="https://www.linkedin.com/in/agam-pandey03"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="mailto:pandeyagam03@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://leetcode.com/u/AgamPandey133/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-    <a href="https://codeforces.com/profile/AgamPandey133"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-    <a href="https://www.codechef.com/users/agam_pandey03"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+    <a href="https://leetcode.com/u/Agam_Pandey/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+    <a href="https://codeforces.com/profile/pandeyagam03"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+    <a href="https://www.codechef.com/users/agampandey11"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
   </p>
 
   <p align="center">
@@ -157,7 +157,7 @@ I am a **B.Tech Information Technology** undergraduate at **IIIT Una** (`2023 �
 ---
 
 #### 📄 FileMate — File Management Platform
-> *React 19 &bull; Node.js &bull; MongoDB &bull; Redis &bull; BullMQ &bull; AWS S3* &nbsp;|&nbsp; [GitHub](https://github.com/AgamPandey133/FileMate) &bull; [Live Demo](https://filemate-1.onrender.com)
+> *React 19 &bull; Node.js &bull; MongoDB &bull; Redis &bull; BullMQ &bull; AWS S3* &nbsp;|&nbsp; [GitHub](https://github.com/AgamPandey133/FileMate) &bull; [Live Demo](https://filemate-1.onrender.com/)
 
 - Built a full-stack **PDF processing web app** with **React 19, Node.js, Express, and MongoDB**, supporting drag-and-drop uploads for merging, splitting, compressing, watermarking, locking, and converting PDFs.
 - Designed an **asynchronous job queue** using **Redis and BullMQ** to offload heavy PDF operations (`pdf-lib`, `qpdf`, `LibreOffice`) to background workers with job status polling and daily usage limits.
@@ -171,19 +171,19 @@ I am a **B.Tech Information Technology** undergraduate at **IIIT Una** (`2023 �
   <table>
     <tr>
       <td align="center" width="33%">
-        <a href="https://leetcode.com/u/AgamPandey133/">
+        <a href="https://leetcode.com/u/Agam_Pandey/">
           <img src="https://img.shields.io/badge/LeetCode-850%2B_Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
           <br/><sub>850+ algorithmic problems solved</sub>
         </a>
       </td>
       <td align="center" width="33%">
-        <a href="https://www.codechef.com/users/agam_pandey03">
+        <a href="https://www.codechef.com/users/agampandey11">
           <img src="https://img.shields.io/badge/CodeChef-1501_(Max)-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
           <br/><sub>Rated 1501 (max) in competitive programming</sub>
         </a>
       </td>
       <td align="center" width="33%">
-        <a href="https://codeforces.com/profile/AgamPandey133">
+        <a href="https://codeforces.com/profile/pandeyagam03">
           <img src="https://img.shields.io/badge/Codeforces-1421_(Max)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
           <br/><sub>Rated 1421 (max) on Codeforces</sub>
         </a>
@@ -221,8 +221,8 @@ I am a **B.Tech Information Technology** undergraduate at **IIIT Una** (`2023 �
 I am actively open to **Software Development Engineer (SDE / Full-Stack / Backend)** and **AI / ML & Agentic Systems Engineer** roles, internships, and high-impact engineering projects.
 
 - 💬 Let's talk about **Distributed Systems, Agentic Workflows, RAG Architecture, or System Design**.
-- 🌐 Portfolio: [agampandey03.vercel.app](https://agampandey03.vercel.app/)
-- 💼 Connect on [LinkedIn](https://linkedin.com/in/agam-pandey03)
+- 🌐 Portfolio: [agampandey03.vercel.app](https://agampandey03.vercel.app)
+- 💼 Connect on [LinkedIn](https://www.linkedin.com/in/agam-pandey03)
 - 📧 Email directly at [pandeyagam03@gmail.com](mailto:pandeyagam03@gmail.com)
 - 🧑‍💻 Explore my repositories: [@AgamPandey133](https://github.com/AgamPandey133)
 
